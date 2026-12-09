@@ -58,6 +58,8 @@ Bộ file thật của dự án — mở ra là thấy mỗi giai đoạn trông
 | [`VO_SCRIPT.md`](examples/the-last-lantern/VO_SCRIPT.md) | Thuyết minh Anh – Việt, mốc thời gian |
 | [`FLOW.md`](examples/the-last-lantern/FLOW.md) | Dự án đi qua 8 giai đoạn: việc làm, file ra, điểm chốt, chuỗi keyframe |
 
+Kịch bản mẫu thứ hai: [`examples/thay-doi-de-thanh-cong/`](examples/thay-doi-de-thanh-cong/) — phim 60 giây, hội thoại tiếng Việt, 3D hoạt hình.
+
 ## Cách dùng (cho người mới)
 
 1. **Cài skill:** copy cả folder này vào thư mục skills của Muse AI, VD: `~/workspace/skills/animated-short-film/`
